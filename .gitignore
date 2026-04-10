@@ -1,0 +1,25 @@
+# Environments
+.env
+
+# Telegram Session files (CRITICAL SECURITY)
+*.session
+*.session-journal
+
+# Download Data
+Download Data/
+
+# Logs
+*.log
+
+# State and queues
+*_state.json
+queue.json
+
+# Cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+.venv/
